@@ -1,28 +1,5 @@
 [
   {
-    "name": "KDS Charity Run 2026",
-    "date": "2026-12-27",
-    "dateRaw": "27 Desember 2026",
-    "categories": [
-      {
-        "distance": "5K",
-        "price": null,
-        "cutoffMinutes": null
-      }
-    ],
-    "routeImage": null,
-    "routeGeo": null,
-    "category": "Charity Run",
-    "location": "Alun-Alun Banjarnegara, Jl. Mayjend Panjaitan No.11-3, Kab. Banjarnegara, Jawa Tengah",
-    "venue": "Banjarnegara, Jawa Tengah, Indonesia",
-    "lat": -7.3558733,
-    "lon": 109.6600728,
-    "sourceUrl": "https://jadwallari.id/events/kds-charity-run/",
-    "source": "jadwallari.id",
-    "confidence": "high",
-    "id": "d137514066727abb"
-  },
-  {
     "name": "Eduversal Charity Virtual Run (Edurun) 2026",
     "date": "2026-12-28",
     "dateRaw": "28 Desember 2025 - 4 Januari 2026",
